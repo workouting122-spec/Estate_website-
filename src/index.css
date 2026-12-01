@@ -52,3 +52,15 @@
 .animate-zoom-in {
   animation: zoomIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+/* /temple route — full-viewport frame for <TempleNightScene /> */
+.temple-page {
+  position: fixed;
+  inset: 0;
+  background: #05070a;
+}
+
+.shader-frame {
+  width: 100%;
+  height: 100%;
+}
